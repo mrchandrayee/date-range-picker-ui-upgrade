@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Basic and premium interactive date range picker built with HTML, CSS and JavaScript.">
+<title>Date Range Picker UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>DATE RANGE PICKER<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="section basic-section">
+    <h2>BASIC DATE RANGE UI</h2>
+    <div class="basic-card">
+      <div class="calendar-header">
+        <button class="nav-btn" data-nav="basic:-1" aria-label="Previous month">‹</button>
+        <div class="month-select-wrap">
+          <select id="basic-month" aria-label="Select month"></select>
+          <span id="basic-year">2026</span>
+        </div>
+        <button class="nav-btn" data-nav="basic:1" aria-label="Next month">›</button>
+      </div>
+      <div class="calendar-grid" id="basic-calendar"></div>
+      <div class="range-summary basic-summary">
+        <div><small>START DATE</small><strong id="basic-start">Aug 10, 2026</strong></div>
+        <span class="summary-arrow">→</span>
+        <div><small>END DATE</small><strong id="basic-end">Aug 21, 2026</strong></div>
+        <div class="duration"><small>DURATION</small><strong id="basic-duration">12 Days</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section premium-section">
+    <h2>PREMIUM DATE RANGE UI</h2>
+    <div class="premium-card">
+      <div class="toolbar">
+        <button data-preset="today">Today</button>
+        <button data-preset="last7">Last 7 Days</button>
+        <button data-preset="month">This Month</button>
+        <button data-preset="clear" class="clear-btn">♧ Clear</button>
+        <button id="apply-range" class="apply-btn">✓ Apply Range</button>
+      </div>
+      <div class="premium-layout">
+        <aside class="range-preview">
+          <div class="calendar-icon">▦</div>
+          <h3>SELECTED RANGE</h3>
+          <strong id="premium-start">Aug 04, 2026</strong>
+          <span class="down-arrow">↓</span>
+          <strong id="premium-end">Aug 10, 2026</strong>
+          <span class="days-pill" id="premium-duration">7 Days</span>
+        </aside>
+        <div class="premium-calendar-wrap">
+          <div class="calendar-header premium-header">
+            <button class="nav-btn" data-nav="premium:-1" aria-label="Previous month">‹</button>
+            <div class="month-select-wrap">
+              <select id="premium-month" aria-label="Select month"></select>
+              <span id="premium-year">2026</span>
+            </div>
+            <button class="nav-btn" data-nav="premium:1" aria-label="Next month">›</button>
+          </div>
+          <div class="calendar-grid" id="premium-calendar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
